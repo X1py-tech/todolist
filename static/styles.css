@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d1d5db;;
+    padding: 40px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: white;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+.feito {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.tarefas {
+    width: 50%;
+}
+
+button {
+    border: none;
+    padding: 6px 10px;
+    margin-left: 5px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button.delete {
+    background-color: red;
+}
+
+button.done {
+    background-color: lightgreen;
+}
+
+button:hover {
+    opacity: 0.8;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Jogos singleplayer para acabar em 2026</title>
+    <link rel="stylesheet" href="../static/styles.css">
+</head>
+<body>
+    <center>
+    <form action="/add" method="post">
+        <h1>Adicionar Jogo singleplayer</h1>
+        <input type="text" name="tarefa" id="task">
+        <button type="submit">Enviar!</button>
+    </form>
+    <h2>Jogos</h2>
+    <div class="tarefas">
+    <ul>
+    {% for t in tarefas %}
+        <li>
+          {% if t.feito %}
+            <div class="feito">{{ t.tarefa }}</div>
+          {% else %}
+            {{ t.tarefa }}
+          {% endif %}
+            <form action="/delete/{{ loop.index0 }}"
+                method="POST"
+                style="display:inline">
+            <button type="submit" class="delete">X</button>
+            </form>
+            <form action="/done/{{ loop.index0 }}"
+                method="POST"
+                style="display:inline;">
+            <button type="submit" class="done">✔</button>
+            </form>
+        </li>
+    {% endfor %}
+    </ul>
+    </div>
+    </center>
+</body>
+</html> 
